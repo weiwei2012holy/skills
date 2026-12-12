@@ -62,7 +62,7 @@
 读取：
 - plan/plan.md
 - source/veins.md
-- draft/ 下所有篇目
+- article/ 下所有篇目
 
 对照本视角的终审清单逐项核查，把结论追加到 review/final-review.md
 的“<视角>”段（pass / fail + 证据 + 必须修复项 + 改写建议）。

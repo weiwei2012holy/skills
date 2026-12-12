@@ -84,18 +84,20 @@ Phase 8  交付          Markdown + 系列索引
 
 ```text
 <workspace>/
-  source/
-    timeline.md     时间线（年份 / 年龄 / 地点 / 事件）
-    veins.md        矿脉挖出的反常识清单
-    quotes.md       原文引用 + 出处
-  plan/
-    plan.md         立项 + 篇目表 + 定调 + 每篇切口（单一规划文件）
-  draft/
-    01-xxx.md       每篇一个文件
-  review/
-    final-review.md 终审记录
-    repair-log.md   仅有修复时写
+  source/             素材 · 内部
+    timeline.md       时间线（年份 / 年龄 / 地点 / 事件）
+    veins.md          矿脉挖出的反常识清单
+    quotes.md         原文引用 + 出处
+  plan/               规划 · 内部
+    plan.md           立项 + 篇目表 + 定调 + 每篇切口（单一规划文件）
+  article/            成品 · 对外
+    01-xxx.md         每篇一个文件，可直接复制发布
+  review/             记录 · 内部
+    final-review.md   终审记录
+    repair-log.md     仅有修复时写
 ```
+
+**注意**：成品在 `article/`，不叫 `draft/`——它的名字必须让人一眼看出可以交付。
 
 **这些文件是 Skill 的长期记忆。** 不要只依赖聊天上下文——长会话里 Agent 一定会忘。
 
