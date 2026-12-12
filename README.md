@@ -25,7 +25,18 @@ ls -l ~/.agents/skills/narrative-article
 # lrwxr-xr-x ... narrative-article -> ~/Project/skills/narrative-article
 ```
 
-**约定**：只收录自己写的技能。第三方技能（`longbridge-*`、`shadcn`、`beautiful-article` 等）由各自上游管理，不进本仓库。
+**约定**：只收录自己写的技能。第三方技能（`longbridge-*`、`shadcn`、`beautiful-article` 等）由各自上游管理，不进本仓库——值得装的见 [`RECOMMENDED.md`](RECOMMENDED.md)。
+
+## 推荐的外部技能
+
+经过实际安装验证的外部技能项目，由上游维护、不复制进本仓库：
+
+| 项目 | 技能 | 用途 |
+|---|---|---|
+| [`ConardLi/garden-skills`](https://github.com/ConardLi/garden-skills) | `motion-showreel` | 用代码做动效 / 产品片 / 动态排版视频，产出 MP4 + 可重建源码 |
+| 同上 | `beautiful-article` | 把 URL / PDF / DOCX / Markdown 编成可离线分享的单文件 HTML 长文 |
+
+安装步骤、依赖和 Windows 注意事项见 [`RECOMMENDED.md`](RECOMMENDED.md)。
 
 **新增技能时**：
 
